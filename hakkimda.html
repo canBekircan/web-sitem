@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımda - Bekircan Pınardağ</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hakkimda.css">
+    <link rel="shortcut icon" href="icons8-b-64 (1).png" type="image/x-icon">
+    <meta name=”keywords” content=”JavaScript,C#,HTML5,CSS3,mssql,java,veritabanı,database,Bekircan,Pınardağ” />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JHD18FS9T4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JHD18FS9T4');
+</script>
+</head>
+<body>
+    <div id="preloader"><div class="loader-content"><div class="loader-ring"></div><div class="loader-text">BEKİRCAN PINARDAĞ</div></div></div>
+    <div id="parallax-container"><div class="parallax-layer layer-bg"></div><div class="parallax-layer layer-overlay"></div><div class="cursor-spotlight"></div></div>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg viewBox="0 0 100 100"><path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" stroke="var(--main-color)" stroke-width="5" fill="none" /><path d="M43 65 L57 35" stroke="var(--main-color)" stroke-width="5" fill="none" /></svg>
+            Bekircan <span style="color:var(--main-color)">Pınardağ</span>
+        </a>
+        <div class="navbar">
+            <a href="index.html" data-lang="nav_home">Ana Sayfa</a>
+            <a href="egitim.html" data-lang="nav_edu">Eğitim</a>
+            <a href="#" class="active" data-lang="nav_about">Hakkımda</a>
+            <a href="iletisim.html" data-lang="nav_contact">İletişim</a>
+
+            <div class="voice-control" onclick="toggleVoice()" aria-label="Sayfayı Sesli Oku" title="Sayfayı Oku / Stop">
+                <i class='bx bx-volume-full' id="voiceIcon"></i>
+            </div>
+            <button class="lang-btn" onclick="toggleLanguage()">
+                <i class='bx bx-globe'></i> <span id="langText">EN</span>
+            </button>
+        </div>
+        <i class='bx bx-menu' id="menu-icon"></i>
+    </header>
+    <section>
+        <div class="about-main">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?q=80&w=1770&auto=format&fit=crop" alt="Hakkımda">
+            </div>
+            <div class="about-text">
+                <h2 data-lang="about_title">Tutkum Kod Satırları Arasında</h2>
+                <h4 data-lang="about_subtitle">Yazılım Geliştirici & Teknoloji Meraklısı</h4>
+                <p data-lang="about_bio_1">Merhaba! Ben Bekircan. Teknolojiye olan ilgim 14 yaşında, ilk "Hello World" kodumu yazmamla başladı. O günden beri, karmaşık problemleri zarif kod satırlarına dönüştürme fikri beni her zaman büyüledi. Lise eğitimimi Bilişim Teknolojileri üzerine tamamladıktan sonra, şu anda Sinop Üniversitesi'nde İnternet ve Ağ Teknolojileri bölümünde akademik kariyerime devam ediyorum.</p>
+                <p data-lang="about_bio_2">Sadece kod yazmıyorum; kullanıcı deneyimini ön planda tutan, hızlı ve estetik dijital çözümler üretiyorum. Boş zamanlarımda yeni teknolojileri araştırmayı, açık kaynak projelere katkıda bulunmayı ve kahve eşliğinde algoritma çözmeyi seviyorum.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-box"><h3>4+</h3><p data-lang="stat_exp">Yıllık Tecrübe</p></div>
+                    <div class="stat-box"><h3>20+</h3><p data-lang="stat_proj">Tamamlanan Proje</p></div>
+                    <div class="stat-box"><h3>∞</h3><p data-lang="stat_coffee">Kahve Tüketimi</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="skills-section">
+            <h2 class="heading" data-lang="skills_head">Teknik Yetkinlikler</h2>
+            <div class="skills-container">
+                <div class="skill-column">
+                    <h3 data-lang="skills_lang">Yazılım Dilleri</h3>
+                    <div class="skill-box"><div class="skill-info"><p>C# / .NET</p><p>90%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="90%"></div></div></div>
+                    <div class="skill-box"><div class="skill-info"><p>Python</p><p>85%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="85%"></div></div></div>
+                    <div class="skill-box"><div class="skill-info"><p>Java</p><p>75%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="75%"></div></div></div>
+                </div>
+                <div class="skill-column">
+                    <h3 data-lang="skills_web">Web Teknolojileri</h3>
+                    <div class="skill-box"><div class="skill-info"><p>HTML5 & CSS3</p><p>95%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="95%"></div></div></div>
+                    <div class="skill-box"><div class="skill-info"><p>JavaScript</p><p>80%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="80%"></div></div></div>
+                    <div class="skill-box"><div class="skill-info"><p data-lang="skill_db">SQL / Veritabanı</p><p>85%</p></div><div class="skill-bar"><div class="skill-level" style="width:0%" data-width="85%"></div></div></div>
+                </div>
+            </div>
+        </div>
+        <div class="interests-container">
+            <div class="interest-card"><i class='bx bx-code-alt'></i><h4 data-lang="int_opensource">Açık Kaynak</h4><p data-lang="int_opensource_desc">GitHub'da proje incelemeyi severim.</p></div>
+            <div class="interest-card"><i class='bx bx-game'></i><h4 data-lang="int_game">Oyun Geliştirme</h4><p data-lang="int_game_desc">Oyun mekanikleri üzerine kafa yorarım.</p></div>
+            <div class="interest-card"><i class='bx bxs-camera'></i><h4 data-lang="int_photo">Fotoğrafçılık</h4><p data-lang="int_photo_desc">Anı yakalamak benim için bir hobi.</p></div>
+            <div class="interest-card"><i class='bx bx-coffee'></i><h4 data-lang="int_coffee">Kahve Kültürü</h4><p data-lang="int_coffee_desc">Yeni çekirdekler denemeye bayılırım.</p></div>
+        </div>
+    </section>
+    <div class="chat-widget">
+        <div class="chat-icon" id="chatIcon"><i class='bx bx-message-dots'></i></div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h3><i class='bx bxs-bot'></i> <span data-lang="chat_title">Asistan</span></h3>
+                <i class='bx bx-x close-btn' id="closeChat"></i>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="message-wrapper bot">
+                    <div class="chat-avatar"><i class='bx bxs-bot'></i></div>
+                    <div class="message-content" data-lang="chat_welcome">Merhaba! Hakkımda merak ettiğin bir şey var mı?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Bir şeyler yazın..." data-lang-placeholder="chat_ph">
+                <button id="sendBtn"><i class='bx bxs-send'></i></button>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-text"><p data-lang="footer_text">Copyright &copy; 2025 Bekircan Pınardağ | Tüm Hakları Saklıdır.</p></div>
+        <div class="footer-iconTop"><a href="#"><i class='bx bx-up-arrow-alt'></i></a></div>
+    </footer>
+        <script src="hakkimda.js"></script>
+</body>
+</html>

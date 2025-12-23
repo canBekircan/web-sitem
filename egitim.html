@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eğitim - Bekircan Pınardağ</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="egitim.css">
+    <link rel="shortcut icon" href="icons8-b-64 (1).png" type="image/x-icon">
+    <meta name=”keywords” content=”JavaScript,C#,HTML5,CSS3,mssql,java,veritabanı,database,Bekircan,Pınardağ” />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JHD18FS9T4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JHD18FS9T4');
+</script>
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-text">BEKİRCAN PINARDAĞ</div>
+        </div>
+    </div>
+    <div id="parallax-container"><div class="parallax-layer layer-bg"></div><div class="parallax-layer layer-overlay"></div><div class="cursor-spotlight"></div><div class="bg-orb orb-1"></div><div class="bg-orb orb-2"></div></div>
+    <header class="header">
+        <a href="anasayfa.html" class="logo">
+            <svg viewBox="0 0 100 100"><path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" stroke="var(--main-color)" stroke-width="5" fill="none" /><path d="M43 65 L57 35" stroke="var(--main-color)" stroke-width="5" fill="none" /></svg>
+            Bekircan <span style="color:var(--main-color)">Pınardağ</span>
+        </a>
+        <div class="navbar">
+            <a href="index.html" data-lang="nav_home">Ana Sayfa</a>
+            <a href="#" class="active" data-lang="nav_edu">Eğitim</a>
+            <a href="hakkimda.html" data-lang="nav_about">Hakkımda</a>
+            <a href="iletisim.html" data-lang="nav_contact">İletişim</a>
+            <div class="voice-control" onclick="toggleVoice()" aria-label="Sayfayı Sesli Oku" title="Sayfayı Oku / Stop">
+                <i class='bx bx-volume-full' id="voiceIcon"></i>
+            </div>
+            <button class="lang-btn" onclick="toggleLanguage()">
+                <i class='bx bx-globe'></i> <span id="langText">EN</span>
+            </button>
+        </div>
+        <i class='bx bx-menu' id="menu-icon"></i>
+    </header>
+    <section>
+        <h2 class="heading" data-lang="edu_title">Eğitim Yolculuğum</h2>
+        <div class="education-container">
+            <div class="education-line"></div>
+            <div class="edu-box left">
+                <div class="edu-content">
+                    <div class="year">2011 - 2014</div>
+                    <h3 data-lang="edu_primary_title">İlkokul Eğitimi</h3>
+                    <p data-lang="edu_primary_desc">Cahit Arf İlkokulu & Bilgi İlköğretim Okulu</p>
+                    <div class="edu-tags">
+                        <span class="tag" data-lang="tag_basic">Temel Eğitim</span>
+                        <span class="tag" data-lang="tag_start">Başlangıç</span>
+                    </div>
+                    <span class="edu-icon"><i class='bx bxs-school'></i></span>
+                </div>
+            </div>
+            <div class="edu-box right">
+                <div class="edu-content">
+                    <div class="year">2014 - 2018</div>
+                    <h3 data-lang="edu_middle_title">Ortaokul Eğitimi</h3>
+                    <p data-lang="edu_middle_desc">Gebze Beylikbağı Ortaokulu</p>
+                    <div class="edu-tags">
+                        <span class="tag" data-lang="tag_science">Fen Bilimleri</span>
+                        <span class="tag" data-lang="tag_math">Matematik</span>
+                    </div>
+                    <span class="edu-icon"><i class='bx bxs-book-reader'></i></span>
+                </div>
+            </div>
+            <div class="edu-box left">
+                <div class="edu-content">
+                    <div class="year">2018 - 2022</div>
+                    <h3 data-lang="edu_high_title">Lise Eğitimi</h3>
+                    <p data-lang="edu_high_desc">STFA Mesleki ve Teknik Anadolu Lisesi - Bilişim Teknolojileri</p>
+                    <div class="edu-tags">
+                        <span class="tag" data-lang="tag_web">Web Tasarım</span>
+                        <span class="tag" data-lang="tag_db">Veritabanı</span>
+                        <span class="tag" data-lang="tag_algo">Algoritma</span>
+                    </div>
+                    <span class="edu-icon"><i class='bx bxs-graduation'></i></span>
+                </div>
+            </div>
+            <div class="edu-box right">
+                <div class="edu-content">
+                    <div class="year" data-lang="edu_uni_date">2025 - Günümüz</div>
+                    <h3 data-lang="edu_uni_title">Üniversite Eğitimi</h3>
+                    <p data-lang="edu_uni_desc">Sinop Üniversitesi - İnternet ve Ağ Teknolojileri</p>
+                    <div class="edu-tags">
+                        <span class="tag" data-lang="tag_cyber">Siber Güvenlik</span>
+                        <span class="tag" data-lang="tag_net">Ağ Yönetimi</span>
+                        <span class="tag" data-lang="tag_soft">Yazılım</span>
+                    </div>
+                    <span class="edu-icon"><i class='bx bxs-data'></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="chat-widget">
+        <div class="chat-icon" id="chatIcon"><i class='bx bx-message-dots'></i></div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h3><i class='bx bxs-bot'></i> <span data-lang="chat_title">Asistan</span></h3>
+                <i class='bx bx-x close-btn' id="closeChat"></i>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="message-wrapper bot">
+                    <div class="chat-avatar"><i class='bx bxs-bot'></i></div>
+                    <div class="message-content" data-lang="chat_welcome">Merhaba! Eğitim hayatım hakkında sorularınız varsa buradayım.</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Bir şeyler yazın..." data-lang-placeholder="chat_ph">
+                <button id="sendBtn"><i class='bx bxs-send'></i></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-text"><p data-lang="footer_text">Copyright &copy; 2025 Bekircan Pınardağ | Tüm Hakları Saklıdır.</p></div>
+    </footer>
+    <script src="egitim.js"></script>
+</body>
+</html>

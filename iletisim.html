@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Bekircan Pınardağ</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="iletisim.css">
+    <link rel="shortcut icon" href="icons8-b-64 (1).png" type="image/x-icon">
+    <meta name=”keywords” content=”JavaScript,C#,HTML5,CSS3,mssql,java,veritabanı,database,Bekircan,Pınardağ” />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JHD18FS9T4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JHD18FS9T4');
+</script>
+</head>
+<body>
+    <div id="preloader"><div class="loader-content"><svg class="hex-spinner" viewBox="0 0 100 100"><path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" /></svg><div class="loader-text">BEKİRCAN PINARDAĞ</div></div></div>
+    <div id="parallax-container"><div class="parallax-layer layer-bg"></div><div class="parallax-layer layer-overlay"></div><div class="cursor-spotlight"></div></div>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg viewBox="0 0 100 100"><path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" stroke="var(--main-color)" stroke-width="5" fill="none" /><path d="M43 65 L57 35" stroke="var(--main-color)" stroke-width="5" fill="none" /></svg>
+            Bekircan <span style="color:var(--main-color)">Pınardağ</span>
+        </a>
+        <div class="navbar">
+            <a href="index.html" data-lang="nav_home">Ana Sayfa</a>
+            <a href="egitim.html" data-lang="nav_edu">Eğitim</a>
+            <a href="hakkimda.html" data-lang="nav_about">Hakkımda</a>
+            <a href="#" class="active" data-lang="nav_contact">İletişim</a>
+
+            <div class="voice-control" onclick="toggleVoice()" aria-label="Sayfayı Sesli Oku" title="Sayfayı Oku / Stop">
+                <i class='bx bx-volume-full' id="voiceIcon"></i>
+            </div>
+            <button class="lang-btn" onclick="toggleLanguage()">
+                <i class='bx bx-globe'></i> <span id="langText">EN</span>
+            </button>
+        </div>
+        <i class='bx bx-menu' id="menu-icon"></i>
+    </header>
+    <section>
+        <div class="contact-intro">
+            <h2 data-lang="contact_title">İletişime Geçin</h2>
+            <p data-lang="contact_desc">Projeleriniz, iş birlikleriniz veya sadece bir merhaba demek için aşağıdaki formu kullanabilir veya iletişim bilgilerimden bana ulaşabilirsiniz.</p>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-details">
+                <div class="contact-info-card">
+                    <div class="icon-box"><i class='bx bxs-envelope'></i></div>
+                    <div><h4 data-lang="card_email">E-Posta</h4><p>bekircanpinardag275@gmail.com</p></div>
+                </div>
+                <div class="contact-info-card">
+                    <div class="icon-box"><i class='bx bxs-map'></i></div>
+                    <div><h4 data-lang="card_loc">Konum</h4><p>Gebze, Kocaeli / Türkiye</p></div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48227.42417777085!2d29.39007425!3d40.80277355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cad0524c7f0d07%3A0x6097d7045f0d38e3!2sGebze%2C%20Kocaeli!5e0!3m2!1str!2str!4v1709230000000!5m2!1str!2str" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <div class="form-header"><h3 data-lang="form_title">Bana Mesaj Gönderin</h3></div>
+                <form onsubmit="iletisimGonder(event)">
+                    <div class="input-group"><i class='bx bxs-user'></i><input type="text" data-lang-placeholder="ph_name" placeholder="Adınız Soyadınız" required></div>
+                    <div class="input-group"><i class='bx bxs-envelope'></i><input type="email" data-lang-placeholder="ph_email" placeholder="E-posta Adresiniz" required></div>
+                    <div class="input-group"><i class='bx bxs-tag'></i><input type="text" data-lang-placeholder="ph_subject" placeholder="Konu (Örn: İş Teklifi, Freelance)"></div>
+                    <div class="input-group textarea"><i class='bx bxs-message-dots'></i><textarea rows="6" data-lang-placeholder="ph_msg" placeholder="Mesajınız..." required></textarea></div>
+                    <button type="submit" class="submit-btn" id="submitButton"><span data-lang="btn_send">Gönder</span> <i class='bx bxs-paper-plane'></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="social-connect">
+            <p data-lang="social_text">Beni Sosyal Medyada Takip Edin</p>
+            <div class="social-links-large">
+                <a href="https://github.com/canBekircan" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/bekircan-p%C4%B1narda%C4%9F-228691223/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.instagram.com/bekir.can5" target="_blank"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <div class="chat-widget">
+        <div class="chat-icon" id="chatIcon"><i class='bx bx-message-dots'></i></div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h3><i class='bx bxs-bot'></i> <span data-lang="chat_title">Asistan</span></h3>
+                <i class='bx bx-x close-btn' id="closeChat"></i>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="message-wrapper bot"><div class="chat-avatar"><i class='bx bxs-bot'></i></div><div class="message-content" data-lang="chat_welcome">Merhaba! İletişim, proje veya teklifleriniz için hızlıca sorabilirsiniz.</div></div>
+            </div>
+            <div class="chat-input-area"><input type="text" id="chatInput" placeholder="Bir şeyler yazın..." data-lang-placeholder="chat_ph"><button id="sendBtn"><i class='bx bxs-send'></i></button></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-text"><p data-lang="footer_text">Copyright &copy; 2025 Bekircan Pınardağ | Tüm Hakları Saklıdır.</p></div>
+        <div class="footer-iconTop"><a href="#"><i class='bx bx-up-arrow-alt'></i></a></div>
+    </footer>
+    <script src="iletisim.js"></script>
+</body>
+</html>
